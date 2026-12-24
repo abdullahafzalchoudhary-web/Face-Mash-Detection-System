@@ -1,4 +1,4 @@
-# Face-Mash-Detection-System
+# Face-Mask-Detection-System
 """Step 1: turn the Kaggle dataset into (a) YOLO format and (b) face crops.
 
 Expected input (after you download and unzip from Kaggle):
